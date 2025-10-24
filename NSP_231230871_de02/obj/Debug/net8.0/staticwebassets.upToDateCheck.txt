@@ -4,6 +4,8 @@ wwwroot\images\Balo.jpeg
 wwwroot\images\Balo_638969010916726565.jpeg
 wwwroot\images\Ip17.webp
 wwwroot\images\Ip17_638969011007764649.webp
+wwwroot\images\laptop.webp
+wwwroot\images\laptop_638969012560204185.webp
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map

@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|d:\\laptrinhweb\\demo\\ktra\\nsp_231230871_de02\\views\\shared\\_nsplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|solutionrelative:views\\shared\\_nsplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|d:\\laptrinhweb\\demo\\ktra\\nsp_231230871_de02\\controllers\\nsphomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|solutionrelative:controllers\\nsphomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|d:\\laptrinhweb\\demo\\ktra\\nsp_231230871_de02\\views\\nspcatalogs\\nspcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|solutionrelative:views\\nspcatalogs\\nspcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|d:\\laptrinhweb\\demo\\ktra\\nsp_231230871_de02\\views\\shared\\_nsplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|solutionrelative:views\\shared\\_nsplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|d:\\laptrinhweb\\demo\\ktra\\nsp_231230871_de02\\views\\nspcatalogs\\nspindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|solutionrelative:views\\nspcatalogs\\nspindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|d:\\laptrinhweb\\demo\\ktra\\nsp_231230871_de02\\views\\nspcatalogs\\nspedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -31,14 +39,6 @@
       "RelativeMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|solutionrelative:views\\nspcatalogs\\nspdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|d:\\laptrinhweb\\demo\\ktra\\nsp_231230871_de02\\views\\nspcatalogs\\nspindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|solutionrelative:views\\nspcatalogs\\nspindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|d:\\laptrinhweb\\demo\\ktra\\nsp_231230871_de02\\controllers\\nsphomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|solutionrelative:controllers\\nsphomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|d:\\laptrinhweb\\demo\\ktra\\nsp_231230871_de02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{26298C13-679F-4308-A270-DDD9B6F0E416}|NSP_231230871_de02.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -50,50 +50,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
               "Title": "nspIndex.cshtml",
               "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspIndex.cshtml",
               "RelativeDocumentMoniker": "Views\\NspCatalogs\\nspIndex.cshtml",
               "ToolTip": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspIndex.cshtml",
               "RelativeToolTip": "Views\\NspCatalogs\\nspIndex.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAABTAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD0AAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-24T03:44:30.969Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "nspEdit.cshtml",
-              "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspEdit.cshtml",
-              "RelativeDocumentMoniker": "Views\\NspCatalogs\\nspEdit.cshtml",
-              "ToolTip": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspEdit.cshtml",
-              "RelativeToolTip": "Views\\NspCatalogs\\nspEdit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-24T03:43:54.913Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "nspDetails.cshtml",
-              "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspDetails.cshtml",
-              "RelativeDocumentMoniker": "Views\\NspCatalogs\\nspDetails.cshtml",
-              "ToolTip": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspDetails.cshtml",
-              "RelativeToolTip": "Views\\NspCatalogs\\nspDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-24T03:43:26.474Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "nspDelete.cshtml",
               "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspDelete.cshtml",
               "RelativeDocumentMoniker": "Views\\NspCatalogs\\nspDelete.cshtml",
@@ -101,25 +75,24 @@
               "RelativeToolTip": "Views\\NspCatalogs\\nspDelete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-24T03:42:45.598Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-24T03:42:45.598Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "nspCreate.cshtml",
               "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspCreate.cshtml",
               "RelativeDocumentMoniker": "Views\\NspCatalogs\\nspCreate.cshtml",
               "ToolTip": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspCreate.cshtml",
               "RelativeToolTip": "Views\\NspCatalogs\\nspCreate.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABGAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADcAAAByAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-24T03:26:39.553Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "NspCatalogsController.cs",
               "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Controllers\\NspCatalogsController.cs",
               "RelativeDocumentMoniker": "Controllers\\NspCatalogsController.cs",
@@ -127,12 +100,11 @@
               "RelativeToolTip": "Controllers\\NspCatalogsController.cs",
               "ViewState": "AgIAAFMAAAAAAAAAAAAIwGYAAACnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T03:22:34.785Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-24T03:22:34.785Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "NspCatalog.cs",
               "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Models\\NspCatalog.cs",
               "RelativeDocumentMoniker": "Models\\NspCatalog.cs",
@@ -140,34 +112,57 @@
               "RelativeToolTip": "Models\\NspCatalog.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAxwBoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T03:19:30.962Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-24T03:19:30.962Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "_NspLayout.cshtml",
               "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\Shared\\_NspLayout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_NspLayout.cshtml",
               "ToolTip": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\Shared\\_NspLayout.cshtml",
               "RelativeToolTip": "Views\\Shared\\_NspLayout.cshtml",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAABtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-24T03:35:39.267Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 1,
               "Title": "nspHomeController.cs",
               "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Controllers\\nspHomeController.cs",
               "RelativeDocumentMoniker": "Controllers\\nspHomeController.cs",
               "ToolTip": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Controllers\\nspHomeController.cs",
               "RelativeToolTip": "Controllers\\nspHomeController.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAkwBgAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBgAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-24T03:11:14.712Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "nspDetails.cshtml",
+              "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspDetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\NspCatalogs\\nspDetails.cshtml",
+              "ToolTip": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspDetails.cshtml",
+              "RelativeToolTip": "Views\\NspCatalogs\\nspDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T03:43:26.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "nspEdit.cshtml",
+              "DocumentMoniker": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\NspCatalogs\\nspEdit.cshtml",
+              "ToolTip": "D:\\LaptrinhWeb\\Demo\\ktra\\NSP_231230871_de02\\Views\\NspCatalogs\\nspEdit.cshtml",
+              "RelativeToolTip": "Views\\NspCatalogs\\nspEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T03:43:54.913Z"
             },
             {
               "$type": "Document",
@@ -179,8 +174,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T03:29:02.604Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-24T03:29:02.604Z"
             }
           ]
         }

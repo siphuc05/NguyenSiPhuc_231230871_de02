@@ -260,3 +260,4 @@ D:\LaptrinhWeb\Demo\ktra\NSP_231230871_de02\bin\Debug\net8.0\runtimes\win\lib\ne
 D:\LaptrinhWeb\Demo\ktra\NSP_231230871_de02\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
 D:\LaptrinhWeb\Demo\ktra\NSP_231230871_de02\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
 D:\LaptrinhWeb\Demo\ktra\NSP_231230871_de02\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+D:\LaptrinhWeb\Demo\ktra\NSP_231230871_de02\obj\Debug\net8.0\NSP_231230871_de02.sourcelink.json

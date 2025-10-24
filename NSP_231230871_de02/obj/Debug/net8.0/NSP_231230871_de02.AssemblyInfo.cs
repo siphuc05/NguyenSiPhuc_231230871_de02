@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NSP_231230871_de02")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53c4e5f04b827b01aa51da2da0b87775566e952a")]
 [assembly: System.Reflection.AssemblyProductAttribute("NSP_231230871_de02")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NSP_231230871_de02")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
