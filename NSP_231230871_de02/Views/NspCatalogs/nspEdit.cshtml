@@ -1,0 +1,111 @@
+﻿@model NSP_231230871_de02.Models.NspCatalog
+
+@{
+    ViewData["Title"] = "Cập nhật sản phẩm";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-header bg-warning text-white text-center rounded-top-4 py-3">
+            <h2 class="mb-0"><i class="bi bi-pencil-square me-2"></i>Cập nhật thông tin sản phẩm</h2>
+        </div>
+
+        <div class="card-body p-4">
+            <form asp-action="nspEdit" enctype="multipart/form-data">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+                <input type="hidden" asp-for="NspId" />
+
+                <div class="row">
+                    <!-- Cột trái: Thông tin -->
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label asp-for="NspId" class="form-label fw-semibold">Mã sản phẩm</label>
+                            <input asp-for="NspId" class="form-control shadow-sm" readonly />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="NspCateName" class="form-label fw-semibold">Tên sản phẩm</label>
+                            <input asp-for="NspCateName" class="form-control shadow-sm" placeholder="Nhập tên sản phẩm..." />
+                            <span asp-validation-for="NspCateName" class="text-danger"></span>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="NspCatePrice" class="form-label fw-semibold">Giá (VNĐ)</label>
+                                <input asp-for="NspCatePrice" class="form-control shadow-sm" placeholder="Nhập giá..." />
+                                <span asp-validation-for="NspCatePrice" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="NspCateQty" class="form-label fw-semibold">Số lượng</label>
+                                <input asp-for="NspCateQty" class="form-control shadow-sm" placeholder="Nhập số lượng..." />
+                                <span asp-validation-for="NspCateQty" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Chọn ảnh mới (nếu muốn thay)</label>
+                            <input type="file" name="HinhAnhFile" accept="image/*" class="form-control" id="imageInput" />
+
+                            <div class="text-center mt-3">
+                                <h6 class="fw-bold text-muted mb-2">Ảnh hiện tại:</h6>
+                                <img id="previewImage" src="@Model.NspPicture"
+                                     alt="Ảnh sản phẩm"
+                                     class="img-thumbnail rounded-4 shadow-sm"
+                                     style="max-height: 250px; object-fit: cover;" />
+                            </div>
+                        </div>
+
+                        <div class="form-check form-switch mb-3">
+                            <input class="form-check-input" asp-for="NspCateActive" type="checkbox" />
+                            <label class="form-check-label fw-semibold" asp-for="NspCateActive">Kích hoạt bán</label>
+                        </div>
+                    </div>
+
+                    <!-- Cột phải: Hình ảnh & Thành tiền -->
+                    <div class="col-md-6 text-center">
+                        <h6 class="fw-bold text-muted mb-2">Xem trước hình ảnh</h6>
+
+                        @if (!string.IsNullOrEmpty(Model.NspPicture))
+                        {
+                            <img src="@Model.NspPicture"
+                                 alt="@Model.NspCateName"
+                                 class="img-fluid rounded-4 shadow-sm mb-3"
+                                 style="max-height: 250px; object-fit: cover;" />
+                        }
+                        else
+                        {
+                            <img src="~/images/no-image.png"
+                                 alt="No Image"
+                                 class="img-fluid rounded-4 shadow-sm mb-3"
+                                 style="max-height: 250px; object-fit: cover;" />
+                        }
+
+                        <div class="alert alert-info rounded-3 mt-3">
+                            <strong>Thành tiền:</strong>
+                            <span class="fw-bold text-primary">
+                                @((Model.NspCatePrice ?? 0) * (Model.NspCateQty ?? 0)).ToString("N0") ₫
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <button type="submit" class="btn btn-success px-4 me-2">
+                        <i class="bi bi-save"></i> Lưu thay đổi
+                    </button>
+                    <a asp-action="nspIndex" class="btn btn-secondary px-4">
+                        <i class="bi bi-arrow-left-circle"></i> Quay lại danh sách
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

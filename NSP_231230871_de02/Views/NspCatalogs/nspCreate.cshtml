@@ -1,0 +1,103 @@
+﻿@model NSP_231230871_de02.Models.NspCatalog
+
+@{
+    ViewData["Title"] = "Thêm sản phẩm";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-header bg-primary text-white text-center rounded-top-4 py-3">
+            <h3 class="mb-0"><i class="bi bi-box-seam me-2"></i>Thêm sản phẩm mới</h3>
+        </div>
+
+        <div class="card-body px-4 py-4">
+            <form asp-action="nspCreate" enctype="multipart/form-data">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                <!-- Mã sản phẩm -->
+                <div class="mb-3">
+                    <label asp-for="NspId" class="form-label fw-bold">Mã sản phẩm</label>
+                    <input asp-for="NspId" class="form-control" placeholder="Nhập mã sản phẩm..." />
+                    <span asp-validation-for="NspId" class="text-danger"></span>
+                </div>
+
+                <!-- Tên sản phẩm -->
+                <div class="mb-3">
+                    <label asp-for="NspCateName" class="form-label fw-bold">Tên sản phẩm</label>
+                    <input asp-for="NspCateName" class="form-control" placeholder="Nhập tên sản phẩm..." />
+                    <span asp-validation-for="NspCateName" class="text-danger"></span>
+                </div>
+
+                <div class="row">
+                    <!-- Giá -->
+                    <div class="col-md-4 mb-3">
+                        <label asp-for="NspCatePrice" class="form-label fw-bold">Giá (VNĐ)</label>
+                        <input asp-for="NspCatePrice" class="form-control" placeholder="Nhập giá..." />
+                        <span asp-validation-for="NspCatePrice" class="text-danger"></span>
+                    </div>
+
+                    <!-- Số lượng -->
+                    <div class="col-md-4 mb-3">
+                        <label asp-for="NspCateQty" class="form-label fw-bold">Số lượng</label>
+                        <input asp-for="NspCateQty" class="form-control" placeholder="Nhập số lượng..." />
+                        <span asp-validation-for="NspCateQty" class="text-danger"></span>
+                    </div>
+
+                    <!-- Thành tiền (tự động hoặc nhập tay) -->
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label fw-bold">Thành tiền (VNĐ)</label>
+                        <input id="ThanhTien" name="ThanhTien" class="form-control" readonly placeholder="Tự tính sau khi nhập giá & SL" />
+                    </div>
+                </div>
+
+                <!-- Hình ảnh -->
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Chọn ảnh sản phẩm</label>
+                    <input type="file" name="HinhAnhFile" accept="image/*" class="form-control" id="imageInput" />
+
+                    <div class="text-center mt-3">
+                        <img id="previewImage" src="~/images/no-image.png"
+                             alt="Xem trước ảnh"
+                             class="img-thumbnail rounded-4 shadow-sm"
+                             style="max-height: 250px; object-fit: cover;" />
+                    </div>
+                </div>
+
+                <!-- Kích hoạt -->
+                <div class="form-check form-switch mb-4">
+                    <input class="form-check-input" asp-for="NspCateActive" type="checkbox" role="switch" />
+                    <label class="form-check-label fw-bold" asp-for="NspCateActive">Kích hoạt bán</label>
+                </div>
+
+                <div class="text-center">
+                    <button type="submit" class="btn btn-success px-4 me-2">
+                        <i class="bi bi-save"></i> Lưu
+                    </button>
+                    <a asp-action="nspIndex" class="btn btn-secondary px-4">
+                        <i class="bi bi-arrow-left"></i> Quay lại
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+
+    <script>
+        // Tự động tính thành tiền khi nhập giá và số lượng
+        const priceInput = document.getElementById('NspCatePrice');
+        const qtyInput = document.getElementById('NspCateQty');
+        const totalInput = document.getElementById('ThanhTien');
+
+        function calcTotal() {
+            const price = parseFloat(priceInput.value) || 0;
+            const qty = parseInt(qtyInput.value) || 0;
+            totalInput.value = (price * qty).toLocaleString('vi-VN');
+        }
+
+        priceInput.addEventListener('input', calcTotal);
+        qtyInput.addEventListener('input', calcTotal);
+    </script>
+}

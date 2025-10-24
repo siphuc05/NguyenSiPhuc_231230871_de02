@@ -1,0 +1,84 @@
+﻿@model NSP_231230871_de02.Models.NspCatalog
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-header bg-primary text-white text-center rounded-top-4 py-3">
+            <h2 class="mb-0"><i class="bi bi-box-seam me-2"></i>Chi tiết sản phẩm</h2>
+        </div>
+
+        <div class="card-body p-4">
+            <div class="row align-items-center">
+                <!-- Thông tin sản phẩm -->
+                <div class="col-md-8">
+                    <dl class="row mb-0">
+                        <dt class="col-sm-4 fw-bold text-secondary">Mã sản phẩm:</dt>
+                        <dd class="col-sm-8">@Model.NspId</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Tên sản phẩm:</dt>
+                        <dd class="col-sm-8">@Model.NspCateName</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Giá (VNĐ):</dt>
+                        <dd class="col-sm-8 text-danger fw-semibold">
+                            @Model.NspCatePrice?.ToString("N0") ₫
+                        </dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Số lượng:</dt>
+                        <dd class="col-sm-8">@Model.NspCateQty</dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Thành tiền:</dt>
+                        <dd class="col-sm-8 text-primary fw-semibold">
+                            @((Model.NspCatePrice ?? 0) * (Model.NspCateQty ?? 0)).ToString("N0") ₫
+                        </dd>
+
+                        <dt class="col-sm-4 fw-bold text-secondary">Trạng thái:</dt>
+                        <dd class="col-sm-8">
+                            @if (Model.NspCateActive)
+                            {
+                                <span class="badge bg-success px-3 py-2">Đang kinh doanh</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary px-3 py-2">Ngừng kinh doanh</span>
+                            }
+                        </dd>
+                    </dl>
+                </div>
+
+                <!-- Hình ảnh sản phẩm -->
+                <div class="col-md-4 text-center">
+                    @if (!string.IsNullOrEmpty(Model.NspPicture))
+                    {
+                        <img src="@Model.NspPicture"
+                             alt="@Model.NspCateName"
+                             class="img-fluid rounded-4 shadow-sm mb-3"
+                             style="max-height: 250px; object-fit: cover;" />
+                    }
+                    else
+                    {
+                        <img src="~/images/no-image.png"
+                             alt="No image"
+                             class="img-fluid rounded-4 shadow-sm mb-3"
+                             style="max-height: 250px; object-fit: cover;" />
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="card-footer bg-light text-center rounded-bottom-4 py-3">
+            <a asp-action="nspEdit" asp-route-id="@Model.NspId" class="btn btn-warning me-2">
+                <i class="bi bi-pencil-square"></i> Sửa
+            </a>
+            <a asp-action="nspIndex" class="btn btn-secondary">
+                <i class="bi bi-arrow-left-circle"></i> Quay lại danh sách
+            </a>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+}

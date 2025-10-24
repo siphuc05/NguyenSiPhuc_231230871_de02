@@ -1,0 +1,80 @@
+﻿@model IEnumerable<NSP_231230871_de02.Models.NspCatalog>
+
+@{
+    ViewData["Title"] = "Danh sách sản phẩm";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="fw-bold text-primary">Danh sách sản phẩm</h2>
+        <a asp-action="nspCreate" class="btn btn-success">
+            <i class="bi bi-plus-circle"></i> Thêm mới
+        </a>
+    </div>
+
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body">
+            <table class="table table-hover align-middle text-center">
+                <thead class="table-primary">
+                    <tr>
+                        <th>Mã SP</th>
+                        <th>Tên sản phẩm</th>
+                        <th>Giá (₫)</th>
+                        <th>Số lượng</th>
+                        <th>Thành tiền (₫)</th>
+                        <th>Hình ảnh</th>
+                        <th>Trạng thái</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td class="fw-semibold">@item.NspId</td>
+                            <td class="text-start fw-semibold">@item.NspCateName</td>
+                            <td class="text-danger fw-semibold">@item.NspCatePrice?.ToString("N0")</td>
+                            <td>@item.NspCateQty</td>
+                            <td class="text-primary fw-semibold">
+                                @(((item.NspCatePrice ?? 0) * (item.NspCateQty ?? 0)).ToString("N0")) ₫
+                            </td>
+                            <td>
+                                @if (!string.IsNullOrEmpty(item.NspPicture))
+                                {
+                                    <img src="@item.NspPicture" alt="@item.NspCateName"
+                                         width="80" height="80"
+                                         class="rounded shadow-sm object-fit-cover" />
+                                }
+                                else
+                                {
+                                    <img src="~/images/no-image.png" alt="No image"
+                                         width="80" height="80"
+                                         class="rounded shadow-sm object-fit-cover" />
+                                }
+                            </td>
+                            <td>
+                                <span class="badge @(item.NspCateActive ? "bg-success" : "bg-secondary")">
+                                    @(item.NspCateActive ? "Đang KD" : "Ngừng KD")
+                                </span>
+                            </td>
+                            <td>
+                                <a asp-action="nspEdit" asp-route-id="@item.NspId"
+                                   class="btn btn-sm btn-warning me-1" title="Sửa">
+                                    <i class="bi bi-pencil-square"></i>
+                                </a>
+                                <a asp-action="nspDetails" asp-route-id="@item.NspId"
+                                   class="btn btn-sm btn-info text-white me-1" title="Xem chi tiết">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a asp-action="nspDelete" asp-route-id="@item.NspId"
+                                   class="btn btn-sm btn-danger" title="Xóa">
+                                    <i class="bi bi-trash"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
